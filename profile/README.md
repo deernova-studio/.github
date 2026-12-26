@@ -1,9 +1,6 @@
 <p align="center">
   <a href="https://deernova.me">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deernova-studio/.github/main/profile/assets/cover-dark.png">
-      <img src="https://raw.githubusercontent.com/deernova-studio/.github/main/profile/assets/cover-light.png" alt="Deernova Studio — Calm interfaces, native tools, and design foundations for humans and AI agents." width="100%">
-    </picture>
+    <img src="https://raw.githubusercontent.com/deernova-studio/.github/main/profile/assets/cover-lake.png" alt="Deernova Studio — A deer drinks from a mountain lake beneath the Milky Way." width="100%">
   </a>
 </p>
 
@@ -28,3 +25,4 @@ Our work shares one design language — **paper, ink, and 1px hairlines**, with 
 | :--- | :--- | :--- |
 | [**deernova**](https://github.com/deernova-studio/deernova) | Monochrome-first design system (`@deernova/style`, `@deernova/page`, `@deernova/material`) packaged as skills for AI coding agents — zero runtime dependencies. | Web · macOS · iOS · iPadOS |
 | [**handy-pick**](https://github.com/deernova-studio/handy-pick) | Lightweight Mac menu bar app for clipboard history, screenshots, and fast on-device OCR. | macOS (Swift) |
+| [**linse**](https://github.com/deernova-studio/linse) | Matches a photo’s colors to a reference image. | Swift |
